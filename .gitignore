@@ -1,0 +1,51 @@
+# Arduino build files
+*.hex
+*.eep
+*.elf
+*.bin
+*.map
+
+# Build directories
+build/
+*.build/
+
+# Arduino IDE files
+.vs/
+.vscode/
+*.code-workspace
+
+# Sketch backup files
+*~
+*.bak
+*.tmp
+*.swp
+
+# Library compilation
+*.a
+*.o
+
+# Python (for TensorFlow tools)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# TensorFlow Lite
+*.tflite.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+*.desktop
+
+# Secrets and credentials
+secrets.h
+credentials.h
+config_local.h
